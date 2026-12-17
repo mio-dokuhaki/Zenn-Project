@@ -6,7 +6,7 @@ topics:
   - "linux"
   - "mac"
   - "contest2024"
-published: true
+published: false
 published_at: "2024-12-07 19:56"
 ---
 

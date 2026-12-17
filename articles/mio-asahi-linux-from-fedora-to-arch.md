@@ -3,7 +3,7 @@ title: "前回の記事からの進捗"
 emoji: "😸"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["Linux", "macOS", "Tech"]
-published: true
+published: false
 ---
 ## 前回からの経過
 前回はAsahi LinuxでのFedoraのインストールを紹介しました。それからいっときFedoraを使っていましたが、私の設定がまずかったのか何故かGNOMEで謎のログインループ（ログイン画面でパスワードを入れたら入れずにまたログイン画面に戻ってくる）を繰り返したので、この際だからと昔から憧れだったArch Linuxをインストールしてみました。

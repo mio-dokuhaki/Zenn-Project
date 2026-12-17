@@ -3,7 +3,7 @@ title: "Hyprland-Dotsを書いてる人のLPを書いてみた"
 emoji: "👏"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["linux", "ポエム"]
-published: true
+published: false
 ---
 ## 今回の記事を書こうと思った理由
 今回の記事も短くなると思いますが、近況として残しておこうと思います。
